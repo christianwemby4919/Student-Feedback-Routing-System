@@ -1,0 +1,11 @@
+name: feedback_routing
+description: Project 27 Student Feedback Routing System
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  uses-material-design: true

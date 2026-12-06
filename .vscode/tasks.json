@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Project 27: Run local demo",
+    "type": "process",
+    "command": "py",
+    "args": ["-3", "backend/server.py", "--demo-controls"],
+    "options": {"cwd": "${workspaceFolder}"},
+    "problemMatcher": []
+  }]
+}

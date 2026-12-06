@@ -1,0 +1,9 @@
+{
+  "student": {"salt": "generated locally", "hash": "generated locally with scrypt"},
+  "student2": {"salt": "generated locally", "hash": "generated locally with scrypt"},
+  "academic": {"salt": "generated locally", "hash": "generated locally with scrypt"},
+  "facilities": {"salt": "generated locally", "hash": "generated locally with scrypt"},
+  "services": {"salt": "generated locally", "hash": "generated locally with scrypt"},
+  "reviewer": {"salt": "generated locally", "hash": "generated locally with scrypt"},
+  "admin": {"salt": "generated locally", "hash": "generated locally with scrypt"}
+}

@@ -1,0 +1,21 @@
+﻿{
+    "release":  "p27-1.0.1",
+    "project":  "27 Student Feedback Routing System",
+    "project_label":  "Christian De vera",
+    "bundle":  "Compiled Flutter Web release and source",
+    "verification_environment":  "Flutter SDK 3.47.8 / Dart 3.13.7; Windows; flutter analyze and isolated HTTP workflow regression passed",
+    "build_path":  "flutter build web --release --no-web-resources-cdn; bundled CanvasKit runtime",
+    "baseline":  "Project27_Week13_VSCode.zip",
+    "hash_algorithm":  "SHA-256",
+    "files":  {
+                  "backend/server.py":  "8f96efec4bf96fde7d65ce2bd420985590c0636cbee1c2897afe74a17b1c53e3",
+                  "frontend/pubspec.yaml":  "acaac1cf8d41f92cf62fc72f5b26e4228bd51647d31d2d0d2f3f97e724365de3",
+                  "frontend/pubspec.lock":  "7c1d9f14205c2acae54cee95243b6bd19e4a0ed6b793afdee452f41e375f494c",
+                  "frontend/lib/main.dart":  "95c788450bbb385c32385abf2a3ef5c96ded16ab0e0dd85821aeda922a099f78",
+                  "frontend/web/api.js":  "e9948784b3ae1e9fdab5821331c51116d7a16fb48cfad8766dc97feaf2057188",
+                  "frontend/web/index.html":  "2c40c5d96f994c8b4516d609daa7faff112a7c1cb0e0c57cedfd582914bde7c3",
+                  "frontend/web/flutter_bootstrap.js":  "4d122aa3b38bb0acc7f357bd12b21a02ea057ac4133fa23c4f7429842f063b98",
+                  "docs/openapi.json":  "faf316e5cb9e83f5dda36f39ebbce3793c523e114eb8c7d7a03cad288319ca41",
+                  "frontend/build/web/main.dart.js":  "371b022a956e8bfc9000b3d791caea8a4a077b6d08918414a3ca86b5f6b46c26"
+              }
+}
